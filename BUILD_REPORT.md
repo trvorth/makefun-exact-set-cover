@@ -75,4 +75,6 @@ runs 3.13, where the popcount shim becomes a direct C call.
   recorded below after commit.
 - This report's sha update: the follow-up commit on top.
 
-Entry commit: PENDING
+Entry commit: 425188f86bbb9b251ec4c394624f87a4f8d648a1 (root commit on
+main, message `entry: exact set cover solver`, holds every entry file;
+this line was added in the commit on top of it, which changes no code).
